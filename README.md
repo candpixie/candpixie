@@ -1,6 +1,6 @@
 <div align="left">
 
-# hey! i'm candy!
+# hey! i'm candy 謝沛鉉
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/candpixie)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:candy@melomed.io)
@@ -11,22 +11,26 @@
 
 ## what i'm working on
 
-**[MeloMed](https://melomed.io)** - music & journalling, developing iOS & mobile apps
-
-**[Gliss](https://gliss-rho.vercel.app)** — acoustic music visualizer
-
-**[2DooD (To Do or Doom)](https://2dood.com)** — an alt. notes app or gtask for todos
+<pre>
+ ___________________________
+|  ### ###  |  ### ### ###  |
+|  ### ###  |  ### ### ###  |
+|___|___|___|___|___|___|___|
+        <a href="https://candyxie.com">candyxie.com</a>
+</pre>
 
 ---
 
 ## interests
 
-music technology · neuroscience · AI safety · human-computer interaction · linguistics · philosophy
+music cognition · neuroscience · music information retrieval · audio ML
 
 ---
 
 <div align="center">
 <sub>hk & nyc · 香港 🇭🇰</sub>
 </div>
+
 <p align="right">
 <img src="https://candpixie.vercel.app/api/views" height="16"/>
+</p>
