@@ -10,7 +10,7 @@
 
 ---
 
-## what i'm working on
+## in practice...
 
 <pre>
  ___________________________
